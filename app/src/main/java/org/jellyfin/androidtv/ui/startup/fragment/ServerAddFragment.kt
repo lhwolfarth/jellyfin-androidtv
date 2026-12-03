@@ -64,6 +64,7 @@ class ServerAddFragment : Fragment() {
 			binding.address.isEnabled = false
 			submitAddress()
 		} else {
+			binding.address.setText("https://147.15.15.28/tvzap-jellyfin")
 			binding.address.requestFocus()
 		}
 
